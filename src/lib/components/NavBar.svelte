@@ -9,6 +9,7 @@
 		{ route: '/2048', label: '2048' },
 		{ route: '/crossword', label: 'Crossword' },
 		{ route: '/games/battleship', label: 'Battleship' },
+		{ route: '/games/the-mind', label: 'The Mind' },
 		{ route: '/about', label: 'About' },
 		{ route: '/contact', label: 'Contact' }
 	];

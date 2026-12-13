@@ -2,8 +2,13 @@
 	import '#lib/styles/tokens.css';
 	import NavBar from '#lib/components/NavBar.svelte';
 	import { navigating } from '$app/state';
+	import { onMount } from 'svelte';
 
 	let { data, children } = $props();
+
+	onMount(() => {
+		fetch('/wake', { method: 'POST' }).catch(() => {});
+	});
 </script>
 
 <header>
