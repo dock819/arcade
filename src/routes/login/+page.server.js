@@ -1,6 +1,10 @@
 import { fail, redirect } from '@sveltejs/kit';
 import { api } from '#lib/server/api.js';
 
+export function load({ url }) {
+	return { error: url.searchParams.get('error') };
+}
+
 export const actions = {
 	default: async ({ request, cookies }) => {
 		const form = await request.formData();

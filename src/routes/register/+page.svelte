@@ -35,3 +35,5 @@
 	</div>
 	<button type="submit" disabled={loading}>{loading ? 'Loading...' : 'Register'}</button>
 </form>
+
+<p><a href="/auth/github" data-sveltekit-reload>Log in with GitHub</a></p>

@@ -1,7 +1,7 @@
 <script>
 	import { enhance } from '$app/forms';
 
-	let { form } = $props();
+	let { data, form } = $props();
 	let loading = $state(false);
 </script>
 
@@ -21,8 +21,8 @@
 		};
 	}}
 >
-	{#if form?.error}
-		<p>{form.error}</p>
+	{#if form?.error || data.error}
+		<p>{form?.error || data.error}</p>
 	{/if}
 
 	<div>
@@ -35,3 +35,5 @@
 	</div>
 	<button type="submit" disabled={loading}>{loading ? 'Loading...' : 'Log in'}</button>
 </form>
+
+<p><a href="/auth/github" data-sveltekit-reload>Log in with GitHub</a></p>
