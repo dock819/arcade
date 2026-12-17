@@ -21,6 +21,6 @@
 		"#lib/*": "./src/lib/*"
 	},
 	"dependencies": {
-		"@chingchiehwang/arcade-core": "^1.2.0"
+		"@chingchiehwang/arcade-core": "^1.2.1"
 	}
 }
